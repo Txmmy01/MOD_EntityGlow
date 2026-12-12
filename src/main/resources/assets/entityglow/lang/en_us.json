@@ -1,0 +1,6 @@
+{
+  "key.category.entityglow.main": "Entity Glow",
+  "key.entityglow.toggle": "Toggle Entity Glow",
+  "message.entityglow.enabled": "Entity Glow: ON",
+  "message.entityglow.disabled": "Entity Glow: OFF"
+}
