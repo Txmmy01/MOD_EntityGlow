@@ -32,7 +32,7 @@ public final class EntityGlowClient implements ClientModInitializer {
                 enabled = !enabled;
 
                 if (client.player != null) {
-                    client.player.displayClientMessage(
+                    client.gui.hud.setOverlayMessage(
                             Component.translatable(enabled
                                     ? "message.entityglow.enabled"
                                     : "message.entityglow.disabled"),
