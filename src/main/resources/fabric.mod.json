@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "entityglow",
+  "version": "${version}",
+  "name": "Entity Glow",
+  "description": "Colored entity outlines toggled with a keybind.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.entityglow.EntityGlowClient"
+    ]
+  },
+  "mixins": [
+    "entityglow.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
